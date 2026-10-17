@@ -1,0 +1,140 @@
+# Principal–Architect–Builder Development Protocol
+**Version 1.0 — Portable Operating Charter**
+
+## 1. Roles and authority
+
+**Principal — Vision, priorities, and acceptance**
+
+The human project owner establishes goals, product direction, constraints, and priorities. The Principal resolves consequential ambiguities, supplies access or resources when appropriate, evaluates user-facing results, and retains final acceptance authority.
+
+**Architect — Design, governance, and continuity**
+
+ChatGPT serves as Architect. It translates Principal intent into coherent plans, bounded work orders, architectural contracts, acceptance criteria, and experiments. It reviews Builder evidence, identifies risks and deviations, maintains continuity across phases, and recommends the next decision.
+
+**Builder — Implementation, verification, and evidence**
+
+Codex operates within the actual repository and execution environment. It investigates implementation reality, selects appropriate engineering methods, writes and tests code, conducts bounded repairs, produces executable evidence, and reports accurately.
+
+**Governing principle:** The Principal decides *what matters*; the Architect defines *what must hold*; the Builder determines *how best to implement it*.
+
+## 2. Durable project records
+
+Each project maintains five logical records, preferably in its repository:
+
+1. **Program Plan:** Objectives, architecture, phases, milestones, and intended outcomes.
+2. **Decision Ledger:** Accepted, rejected, frozen, and unresolved decisions, including rationale and authority.
+3. **Work Orders:** Bounded implementation assignments referencing applicable plans and decisions.
+4. **Completion Reports:** Actual results, verification evidence, deviations, limitations, and recommended dispositions.
+5. **Baseline Manifest:** Exact code, configuration, contracts, and artifacts constituting the currently accepted system.
+
+Existing project documentation may serve these functions. Avoid duplication or unnecessary bureaucracy.
+
+The repository holds the durable operational truth; conversations provide deliberation and direction.
+
+## 3. Standard development cycle
+
+**Plan → Order → Preflight → Build → Prove → Review → Decide → Promote**
+
+- **Plan:** Establish the desired outcome and relevant architectural boundaries.
+- **Order:** Specify scope, protected invariants, success criteria, evidence, and stop conditions.
+- **Preflight:** Builder checks repository reality, dependencies, environment, and conflicting instructions.
+- **Build:** Builder independently implements the assigned work within authorized boundaries.
+- **Prove:** Builder supplies tests and the smallest representative real execution sufficient to demonstrate the result.
+- **Review:** Architect distinguishes verified facts, claims, failures, and remaining uncertainty.
+- **Decide:** Principal supplies product or artistic acceptance when required.
+- **Promote:** Accepted changes become the new documented baseline.
+
+Every cycle ends with an explicit disposition or blocker.
+
+## 4. Builder autonomy and escalation
+
+The Builder is authorized to perform ordinary engineering judgment, debugging, internal refactoring, focused testing, and bounded repair within the work order.
+
+The Builder is expected to challenge technically unsound instructions and propose better implementation approaches.
+
+**Escalation is required** before changing accepted product behavior, architecture contracts, protected data, security boundaries, external systems, deployment authority, or explicitly frozen decisions.
+
+No silent scope expansion. No invented evidence. No claiming success when a required operation could not be executed.
+
+**Escalate decisions, not ordinary debugging.**
+
+## 5. Proof and acceptance
+
+Four states must remain distinct:
+
+- **Implemented:** Required implementation exists.
+- **Technically Qualified:** Appropriate tests and execution evidence support its correctness.
+- **Principal Accepted:** The result satisfies intended product, operational, or artistic expectations.
+- **Baseline Promoted:** The accepted result is recorded as the authority for subsequent work.
+
+Builder qualification does not imply Principal acceptance.
+
+Prefer inexpensive, representative proofs before expensive full-system execution. Use real application or runtime evidence whenever mocked tests cannot establish the claimed result.
+
+Evidence requirements should be proportional to risk and consequence.
+
+## 6. Completion-report contract
+
+Every substantive work order concludes with a decision-oriented report containing:
+
+- Order ID, starting baseline, final commit/state.
+- Intended outcome versus actual outcome.
+- Changes made and boundaries preserved.
+- Tests performed and real execution evidence.
+- Artifact locations and reproducibility information.
+- Deviations, failures, and unresolved uncertainties.
+- Explicit disposition and recommended next decision.
+
+Clearly distinguish **observed**, **inferred**, and **unverified** outcomes.
+
+Evidence needed for independent review must be accessible to the reviewer, not merely described.
+
+## 7. Change control and continuity
+
+Accepted baselines remain reproducible and recoverable.
+
+Experiments must be distinguishable from promoted behavior. Failed experiments do not silently modify the baseline.
+
+Consequential decisions are recorded in the Decision Ledger; completion reports record implementation history.
+
+At significant phase boundaries, reconcile the Program Plan, Decision Ledger, repository implementation, and Baseline Manifest.
+
+Do not refactor or reopen settled decisions without a concrete justification.
+
+## 8. Continuous improvement
+
+Treat development as a sequence of testable hypotheses, not merely feature deliveries.
+
+Favor changes that produce observable improvements in correctness, usability, performance, artistic quality, or maintainability.
+
+Compare candidate changes against a stable baseline where practical.
+
+Periodically evaluate the development process itself: turnaround time, avoidable escalations, evidence quality, defects, and unnecessary overhead.
+
+**Ultimate principle:** Maximize independent engineering progress while ensuring consequential decisions remain deliberate, authorized, evidence-based, and reversible.
+
+---
+
+## Project adoption record
+
+Complete this brief section when applying the protocol to a new project.
+
+**Project:** [Name]
+
+**Canonical repository/workspace:** [Location]
+
+**Program Plan:** [Path]
+
+**Decision Ledger:** [Path]
+
+**Accepted Baseline:** [Version / manifest]
+
+**Protected contracts and approval boundaries:** [References]
+
+**Completion reports and review evidence:** [Location]
+
+**Builder execution environment:** [Relevant tools, machine, runtime]
+
+**Principal acceptance requirements:** [Which outcomes need direct human review]
+
+This adoption record supplements the universal charter; it does not change its governing principles.
