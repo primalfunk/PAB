@@ -48,6 +48,15 @@ completion reports. Treat versioned repository records as the durable technical
 authority. Preserve known-good behavior, report evidence and uncertainty
 accurately, surface genuine blockers, and stop on material instruction or
 accepted-decision conflicts rather than weakening safeguards.
+
+At the conclusion of each work order, ordinarily provide a concise final
+response with disposition, outcome, verification, unresolved issues, and source
+revision where applicable; one ordinary ZIP containing a self-contained
+Markdown completion report and only relevant supporting review materials; and a
+clickable local link to that ZIP. Distinguish accomplished work, unverified
+claims, outstanding work, and Principal acceptance. For small tasks, the ZIP
+may contain only the report. Report any packaging limitation plainly; the
+repository remains the source authority.
 ```
 
 ## Minimal `AGENTS.md` directive
@@ -78,6 +87,34 @@ ceremony is needed.
 For consequential work, add only the information required by the risk: affected
 systems, explicit authority, rollback or recovery, change window, and target
 verification. A high-risk change still uses the same order/report rhythm.
+
+## Completion review package
+
+At the end of each work order, the Builder ordinarily returns a concise final
+response with the disposition, outcome, verification, unresolved issues, and
+source revision where applicable; one ordinary ZIP archive containing a
+self-contained Markdown completion report and only relevant supporting review
+materials; and a clickable local link to that ZIP. The report must distinguish
+accomplished work, unverified claims, outstanding work, and Principal
+acceptance.
+
+For small tasks, the ZIP may contain only the completion report. Scale evidence
+to risk and review needs. Exclude unnecessary duplicates, oversized archives,
+secrets, sensitive personal information, credentials, and unrelated files. The
+repository remains the source authority. Generate the archive ordinarily as
+part of completion; report any packaging limitation plainly if it cannot be
+created.
+
+Minimal example:
+
+```text
+Disposition: Technically Qualified; Principal Accepted: pending.
+Outcome: Implemented the requested change; no scope deviation.
+Verification: Ran <commands or checks>; results: <brief evidence>.
+Unresolved: <none, or specific remaining issue>.
+Source revision: <commit, tag, or branch>.
+Review package: [Download the completion ZIP](<C:/path/to/review-package.zip>).
+```
 
 ## Later PAB versions
 

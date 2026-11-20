@@ -140,6 +140,30 @@ deviations, unresolved uncertainty, and an explicit disposition. A concise
 report is sufficient when the risk is low; consequential work requires enough
 detail for independent review and recovery.
 
+### Standard review package
+
+At the conclusion of each work order, the Builder ordinarily provides:
+
+1. A concise final response stating the disposition, outcome, verification,
+   unresolved issues, and source revision where applicable.
+2. One ordinary ZIP archive containing a self-contained Markdown completion
+   report and only the supporting review materials relevant to that work.
+3. A clickable local link to the ZIP in the final response so the Principal can
+   locate it and upload it into the ChatGPT Project conversation.
+
+The completion report distinguishes accomplished work from unverified claims,
+outstanding work, and Principal acceptance. For a small task, the ZIP may
+contain only the completion report. Evidence depth scales with actual risk and
+review needs. Avoid unnecessary duplication, oversized archives, secrets,
+sensitive personal information, credentials, and unrelated files. The review
+package is a handoff artifact; the versioned repository remains the source
+authority.
+
+The Builder should ordinarily generate the archive as part of completion
+without waiting for a separate request. If packaging is unavailable or fails,
+the Builder reports that limitation plainly and does not imply that the ZIP was
+created.
+
 ## 7. Continuity and improvement
 
 Experiments remain distinguishable from promoted behavior. Do not reopen settled
