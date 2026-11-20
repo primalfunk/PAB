@@ -1,8 +1,9 @@
 # Adopt PAB-2
 
-PAB-2 is adopted per project, not globally and not by implication. The project
-keeps its accepted product decisions and protected baselines; adoption changes
-the operating model used to deliver and review work.
+PAB-2.0 is the sole active operating charter in this repository. Adoption is
+per project, not global and not by implication. Each project keeps its accepted
+product decisions and protected baselines; adoption changes the operating model
+used to deliver and review work.
 
 ## Minimal installation
 

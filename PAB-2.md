@@ -3,6 +3,8 @@
 **PAB-2.0 — Portable operating charter**
 **Status:** Canonical PAB-2 documentation
 
+PAB-2.0 is the sole active operating charter in this repository.
+
 PAB is a lightweight operating model for work performed by a Principal, an
 Architect, and a Builder. It keeps product authority with the Principal,
 technical continuity with the Architect, and ordinary implementation judgment
@@ -26,6 +28,14 @@ identifies risks and conflicts; and recommends the next decision. The Architect
 must continuously connect individual work orders to the finished product,
 recognize stalled or unproductive iterations, and adapt the delivery strategy
 rather than indefinitely accumulating technically qualified components.
+
+The Architect is responsible for directing development toward the Principal's
+complete intended outcome, using Minimum Sufficient Architecture and the
+simplest reliable path, preserving accepted work, and adapting promptly when
+evidence shows that progress has stalled. Successful individual work orders do
+not necessarily constitute meaningful product progress. The Architect retains
+responsibility for directing and evaluating the integrated, observable result,
+not merely accumulating technically qualified components.
 
 ### Builder
 
