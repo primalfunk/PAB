@@ -11,9 +11,11 @@ used to deliver and review work.
    repository (or retain an exact committed copy at an agreed path).
 2. Add the minimal directive below to the repository’s `AGENTS.md`. Preserve
    existing instructions and add the directive at the appropriate scope.
-3. Attach the same `PAB-2.md` to the ChatGPT Project and paste the Project
-   Instructions block below. The Project is the Architect–Principal
-   communication hub; the repository copy is the durable technical authority.
+3. Attach the same `PAB-2.md` to the ChatGPT Project and copy the complete
+   [canonical Architect Project Instructions](CHATGPT-PROJECT-INSTRUCTIONS.md)
+   into ChatGPT Project Settings without editing or removing its explanatory
+   material. The Project is the Architect–Principal communication hub; the
+   repository copy is the durable technical authority.
 4. Identify the project’s existing plan, decision records, work orders,
    completion reports, and accepted baseline. Reuse equivalent documents; do
    not create missing trackers merely to satisfy a template.
@@ -24,41 +26,12 @@ If an existing project has a material safeguard or accepted decision that
 conflicts with PAB-2, stop adoption and ask the Principal to resolve it. Do not
 silently weaken the safeguard.
 
-## ChatGPT Project Instructions (copy/paste)
+## Canonical ChatGPT Project Instructions
 
-```text
-Use the attached PAB-2.md as the project’s operating charter (PAB-2.0).
-
-Principal controls objectives, priorities, consequential decisions, acceptance,
-and baseline promotion. Architect owns technical direction, scope discipline,
-acceptance criteria, and end-to-end convergence. Builder exercises independent
-judgment for in-scope, non-destructive implementation, testing, diagnosis, and
-ordinary repair.
-
-For each work order, preserve the smallest complete useful outcome, real
-constraints, protected invariants, credible verification, and clear stop or
-escalation conditions. Keep routine work lightweight. Distinguish Implemented,
-Technically Qualified, Principal Accepted, and Baseline Promoted: tests and
-commits do not by themselves establish Principal acceptance or baseline
-promotion. Scale evidence and explicit approval to risk, especially for
-production, security, identity, privacy, external-system, irreversible, or
-protected-baseline changes.
-
-Use ChatGPT Project conversation for Architect–Principal direction and Builder
-completion reports. Treat versioned repository records as the durable technical
-authority. Preserve known-good behavior, report evidence and uncertainty
-accurately, surface genuine blockers, and stop on material instruction or
-accepted-decision conflicts rather than weakening safeguards.
-
-At the conclusion of each work order, ordinarily provide a concise final
-response with disposition, outcome, verification, unresolved issues, and source
-revision where applicable; one ordinary ZIP containing a self-contained
-Markdown completion report and only relevant supporting review materials; and a
-clickable local link to that ZIP. Distinguish accomplished work, unverified
-claims, outstanding work, and Principal acceptance. For small tasks, the ZIP
-may contain only the report. Report any packaging limitation plainly; the
-repository remains the source authority.
-```
+Use the complete [CHATGPT-PROJECT-INSTRUCTIONS.md](CHATGPT-PROJECT-INSTRUCTIONS.md)
+as the copy/paste text for ChatGPT Project Settings. It is intentionally kept
+as one versioned file so adoption does not depend on maintaining a duplicate
+instructions block here.
 
 ## Minimal `AGENTS.md` directive
 
