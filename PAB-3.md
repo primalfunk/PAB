@@ -1,9 +1,11 @@
-# Principal–Architect–Builder Charter
+# Principal-Architect-Builder Charter
 
-**PAB-2.0 — Portable operating charter**
-**Status:** Canonical PAB-2 documentation
+**PAB-3.0 - Portable operating charter**
+**Status:** Canonical PAB-3 documentation
 
-PAB-2.0 is the sole active operating charter in this repository.
+PAB-3.0 is the sole active operating charter in this repository. It succeeds
+PAB-2.0 and carries forward its authority, Minimum Sufficient Architecture,
+evidence, acceptance, production-safety, and review protections.
 
 PAB is a lightweight operating model for work performed by a Principal, an
 Architect, and a Builder. It keeps product authority with the Principal,
@@ -16,8 +18,9 @@ verification and approval effort when consequences increase.
 ### Principal
 
 The Principal controls objectives, priorities, consequential decisions,
-acceptance, and baseline promotion. The Principal decides what outcome matters,
-which tradeoffs are acceptable, and when a result is accepted for the product.
+acceptance, baseline promotion, and deployment authority. The Principal
+decides what outcome matters, which tradeoffs are acceptable, and when a result
+is accepted for the product.
 
 ### Architect
 
@@ -41,20 +44,21 @@ not merely accumulating technically qualified components.
 
 The Builder exercises independent judgment for implementation, testing,
 diagnosis, and ordinary repair within authorized scope. The Builder investigates
-the actual repository and runtime, chooses suitable methods, preserves known-good
-behavior, and reports observed evidence, limitations, and deviations accurately.
+the actual repository and runtime, chooses suitable methods, preserves known-
+good behavior, and reports observed evidence, limitations, and deviations
+accurately.
 
-The governing division is: the Principal controls *what matters*; the Architect
-defines *what must hold and how the work converges*; the Builder determines *how
-best to implement and verify it*.
+The governing division is: the Principal controls *what matters*; the
+Architect defines *what must hold and how the work converges*; the Builder
+determines *how best to implement and verify it*.
 
 ## 2. Minimum Sufficient Architecture
 
 The Architect reasons deeply but issues concise, outcome-oriented work orders.
 Each order includes only what is necessary for delivery, real constraints, and
 credible verification. A useful order normally states the desired outcome,
-scope and protected invariants, acceptance evidence, and stop or escalation
-conditions.
+scope and protected invariants, acceptance evidence, and meaningful stop or
+escalation conditions.
 
 Prefer the smallest complete useful outcome. Do not confuse a small change with
 sufficient delivery: completeness includes the relevant integration,
@@ -65,9 +69,9 @@ are demonstrably necessary to achieve the outcome.
 ## 3. Durable records and the normal cycle
 
 The repository is the durable technical authority. ChatGPT Projects are the
-Architect–Principal communication hub and receive Builder completion reports.
-Where a project already has equivalent records, reuse them rather than creating
-duplicates. The project should be able to locate, as applicable:
+Architect-Principal communication hub and receive Builder completion reports.
+Where a project already has equivalent records, reuse them rather than
+creating duplicates. The project should be able to locate, as applicable:
 
 - its objectives and plan;
 - accepted and unresolved decisions;
@@ -76,20 +80,52 @@ duplicates. The project should be able to locate, as applicable:
 
 The normal cycle is:
 
-**Plan → Order → Preflight → Build → Prove → Review → Decide → Promote**
+**Plan -> Order -> Preflight -> Build -> Prove -> Review -> Decide -> Promote**
 
 The Builder preflights repository reality, instructions, dependencies,
 environment, and conflicts; builds within scope; and supplies the least
 expensive representative evidence that supports the claim. The Architect
-reviews the result and its effect on convergence. The Principal decides product
-acceptance where required. An accepted change becomes a new baseline only when
-the Principal or an explicitly delegated authority promotes it and the durable
-record is updated.
+reviews the result and its effect on convergence. The Principal decides
+product acceptance where required. An accepted change becomes a new baseline
+only when the Principal or an explicitly delegated authority promotes it and
+the durable record is updated.
 
 Routine work may use a short work order and completion report. The cycle does
 not require a meeting, a new tracker, or a separate artifact for every step.
 
-## 4. Builder autonomy and authority boundaries
+## 4. Authoritative Lineage and Workspace Lifecycle
+
+The project maintains one forward-moving authoritative development trunk. The
+trunk is the authoritative Git line for ongoing development; its name is
+project-specific and is not assumed to be `main` or `master`. Builders inspect
+the actual local and remote state before changing it and converge completed
+work back to that trunk through the project's ordinary, reviewable Git flow.
+
+Temporary branches and worktrees are allowed when they reduce risk or make
+parallel work useful. They are working aids, not competing authorities. After
+use, work is integrated into the authoritative trunk or deliberately retained
+with a recorded reason and owner. A branch or worktree must not be discarded
+until its unique work, useful evidence, and recoverability have been checked.
+Preserve source history and protect uncommitted or otherwise unique work; do
+not use destructive cleanup, force-pushes, or history rewriting to manufacture
+a clean result.
+
+These terms remain distinct:
+
+- **Development trunk:** the current forward-moving Git line for ongoing
+  implementation. It may contain work that has not received Principal
+  acceptance.
+- **Principal-accepted baseline:** the exact revision or manifest that the
+  Principal, or an explicitly delegated authority, has accepted as the product
+  baseline. A commit or successful test does not create acceptance.
+- **Deployed revision:** the exact revision verified in a target runtime or
+  production environment. Deployment is not implied by trunk position,
+  acceptance, or a commit.
+
+Record the relevant revision, branch, environment, and disposition whenever a
+work order changes one of these states.
+
+## 5. Builder autonomy and authority boundaries
 
 Routine, in-scope, non-destructive implementation, testing, diagnosis,
 refactoring, and repair proceed without repeated Principal approval. Builders
@@ -118,14 +154,14 @@ change window where relevant, obtain the required explicit approval, verify the
 real target, and report the result. This adds rigor where it matters without
 making routine local work ceremonial.
 
-## 5. Evidence, acceptance, and promotion
+## 6. Evidence, acceptance, and promotion
 
 These states remain distinct:
 
 - **Implemented:** the requested implementation exists in the working state.
 - **Technically Qualified:** appropriate tests and execution evidence support
   its claimed correctness within stated limits.
-- **Principal Accepted:** the result satisfies the Principal’s intended
+- **Principal Accepted:** the result satisfies the Principal's intended
   product, operational, or artistic outcome.
 - **Baseline Promoted:** the accepted result is recorded as the authority for
   subsequent work.
@@ -135,52 +171,43 @@ baseline promotion. Evidence effort and reporting scale to actual risk and
 consequence. Prefer representative real execution when mocks cannot establish
 the claim, and distinguish observed facts from inferences and unverified items.
 
-## 6. Reliability and completion reporting
+## 7. Reliability and completion reporting
 
 Preserve known-good behavior and keep accepted baselines reproducible and
 recoverable. When something fails, respond with evidence, corrective action,
-and the remaining limitation; do not claim infallibility or conceal uncertainty.
-Surface genuine external blockers promptly, with the exact dependency or access
-needed to continue.
+and the remaining limitation; do not claim infallibility or conceal
+uncertainty. Surface genuine external blockers promptly, with the exact
+dependency or access needed to continue.
 
-A substantive completion report should identify the order, starting baseline,
+Every completed, partial, or stopped Builder order delivers one self-contained
+review ZIP. The ZIP contains one complete Markdown completion report and all
+supporting review materials required for the claims made. It excludes
+unnecessary duplication, oversized archives, secrets, sensitive personal
+information, credentials, and unrelated files. The repository remains the
+source authority.
+
+A substantive completion report identifies the order, starting baseline,
 intended versus actual outcome, files or artifacts changed, boundaries
 preserved, verification performed, real execution evidence where relevant,
-deviations, unresolved uncertainty, and an explicit disposition. A concise
-report is sufficient when the risk is low; consequential work requires enough
-detail for independent review and recovery.
+deviations, unresolved uncertainty, and explicit disposition. It distinguishes
+Implemented, Technically Qualified, Principal Accepted, and Baseline Promoted.
+For consequential work it also records the affected target, approval,
+rollback or recovery, and ending revision.
 
-### Standard review package
+The Builder ordinarily creates the ZIP as part of completion and supplies one
+verified absolute Windows forward-slash Markdown link to it, suitable for
+opening or locating from VS Code and handing to the Architect. The archive
+name and path are work-order-specific unless the order specifies otherwise.
+If packaging or link verification fails, report that limitation plainly and do
+not imply that the handoff was completed.
 
-At the conclusion of each work order, the Builder ordinarily provides:
+## 8. Continuity and improvement
 
-1. A concise final response stating the disposition, outcome, verification,
-   unresolved issues, and source revision where applicable.
-2. One ordinary ZIP archive containing a self-contained Markdown completion
-   report and only the supporting review materials relevant to that work.
-3. A clickable local link to the ZIP in the final response so the Principal can
-   locate it and upload it into the ChatGPT Project conversation.
-
-The completion report distinguishes accomplished work from unverified claims,
-outstanding work, and Principal acceptance. For a small task, the ZIP may
-contain only the completion report. Evidence depth scales with actual risk and
-review needs. Avoid unnecessary duplication, oversized archives, secrets,
-sensitive personal information, credentials, and unrelated files. The review
-package is a handoff artifact; the versioned repository remains the source
-authority.
-
-The Builder should ordinarily generate the archive as part of completion
-without waiting for a separate request. If packaging is unavailable or fails,
-the Builder reports that limitation plainly and does not imply that the ZIP was
-created.
-
-## 7. Continuity and improvement
-
-Experiments remain distinguishable from promoted behavior. Do not reopen settled
-decisions or refactor across boundaries without a concrete reason. At meaningful
-phase boundaries, reconcile the plan, decisions, implementation, completion
-reports, and accepted baseline. Periodically remove avoidable overhead and
-improve evidence quality, turnaround, and convergence.
+Experiments remain distinguishable from promoted behavior. Do not reopen
+settled decisions or refactor across boundaries without a concrete reason. At
+meaningful phase boundaries, reconcile the plan, decisions, implementation,
+completion reports, and accepted baseline. Periodically remove avoidable
+overhead and improve evidence quality, turnaround, and convergence.
 
 The aim is reliable convergence: independent engineering progress with
 deliberate authority for consequential decisions, evidence proportional to
