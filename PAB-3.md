@@ -110,6 +110,14 @@ Preserve source history and protect uncommitted or otherwise unique work; do
 not use destructive cleanup, force-pushes, or history rewriting to manufacture
 a clean result.
 
+**GitHub integration:** When GitHub is the project's shared remote, maintain
+its authoritative trunk in alignment with the project's development trunk.
+Prefer short-lived integration branches and reviewable pull requests where
+appropriate; respect configured branch protections and required checks. Verify
+successful integration on the remote before declaring convergence complete.
+Retire superseded branches and worktrees once their unique work and evidence
+are preserved. Do not maintain parallel long-lived development authorities.
+
 These terms remain distinct:
 
 - **Development trunk:** the current forward-moving Git line for ongoing
