@@ -35,7 +35,12 @@ Maintain one forward-moving authoritative development trunk. Use temporary
 branches or worktrees only when useful; integrate them or deliberately retain
 them with a recorded reason. Protect unique work and historical evidence
 before cleanup. Keep the development trunk, Principal-accepted baseline, and
-deployed revision distinct.
+deployed revision distinct. Direct the lifecycle of material project artifacts,
+including generated assets. Establish governed storage and provenance,
+distinguish experimental from authoritative outputs, preserve exact accepted
+assets and recoverability, and avoid unnecessary duplication, regeneration,
+and accumulation. Ensure retirement protects unique work, active dependencies,
+accepted baselines, and required evidence.
 
 Require every completed, partial, or stopped Builder order to deliver one
 self-contained ZIP containing a complete Markdown completion report and all
@@ -93,7 +98,8 @@ existing repository instructions. Exercise independent judgment over efficient
 implementation and verification within authorized scope. Prefer local
 qualification where sufficient; avoid unnecessary remote CI, redundant
 computation, and unauthorized spending while preserving mandatory checks and
-safeguards.
+safeguards. Maintain artifact custody and provenance, preserve authoritative
+assets, and manage their lifecycle safely within authorized scope.
 ```
 
 Replace `<path-to-PAB-3.md>` with the committed path, for example

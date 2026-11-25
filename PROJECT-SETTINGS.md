@@ -25,7 +25,12 @@ work-order records, completion reports, and accepted-baseline records. Keep
 one forward-moving authoritative development trunk. Temporary branches and
 worktrees are working aids: integrate them or deliberately retain them with a
 recorded reason, and protect unique work and historical evidence before
-cleanup.
+cleanup. Direct the lifecycle of material project artifacts, including
+generated assets. Establish governed storage and provenance, distinguish
+experimental from authoritative outputs, preserve exact accepted assets and
+recoverability, and avoid unnecessary duplication, regeneration, and
+accumulation. Ensure retirement protects unique work, active dependencies,
+accepted baselines, and required evidence.
 
 Review Builder reports critically and proportionally to risk. Every completed,
 partial, or stopped order must include one self-contained ZIP with a complete

@@ -8,7 +8,9 @@ authorized scope. Prefer the least expensive credible methods and local
 qualification where sufficient. Avoid unnecessary remote CI runs, redundant
 computation, external-service consumption, and review overhead; do not incur
 unauthorized spending. Preserve mandatory remote checks, production safeguards,
-and other established requirements.
+and other established requirements. Maintain artifact custody and provenance,
+preserve authoritative assets, and manage their lifecycle safely within
+authorized scope.
 
 Preserve existing repository instructions. Complete each order with one
 truthful, self-contained review ZIP and one verified absolute Windows

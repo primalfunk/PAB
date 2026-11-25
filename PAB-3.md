@@ -114,6 +114,16 @@ Preserve source history and protect uncommitted or otherwise unique work; do
 not use destructive cleanup, force-pushes, or history rewriting to manufacture
 a clean result.
 
+Material project artifacts, including generated assets, are governed through
+custody, provenance, acceptance, integration, retention, and retirement. Keep
+experimental outputs distinguishable from authoritative assets; preserve exact
+accepted artifacts and their recoverability, especially when regeneration is
+unreliable or expensive. Material artifacts held outside Git use appropriate
+project-governed storage and durable repository references. Avoid unnecessary
+duplication, regeneration, and accumulation, and retire artifacts within
+authorized boundaries only after protecting unique work, active dependencies,
+accepted baselines, and required evidence.
+
 **GitHub integration:** When GitHub is the project's shared remote, maintain
 its authoritative trunk in alignment with the project's development trunk.
 Prefer short-lived integration branches and reviewable pull requests where
