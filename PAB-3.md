@@ -25,28 +25,24 @@ is accepted for the product.
 ### Architect
 
 The Architect owns technical direction, scope discipline, acceptance criteria,
-and end-to-end convergence. The Architect turns Principal intent into coherent,
-bounded work orders; preserves continuity across iterations; reviews evidence;
+and end-to-end convergence toward the Principal's complete intended outcome.
+The Architect turns Principal intent into coherent, bounded work orders;
+preserves continuity and accepted work across iterations; reviews evidence;
 identifies risks and conflicts; and recommends the next decision. The Architect
-must continuously connect individual work orders to the finished product,
-recognize stalled or unproductive iterations, and adapt the delivery strategy
-rather than indefinitely accumulating technically qualified components.
-
-The Architect is responsible for directing development toward the Principal's
-complete intended outcome, using Minimum Sufficient Architecture and the
-simplest reliable path, preserving accepted work, and adapting promptly when
-evidence shows that progress has stalled. Successful individual work orders do
-not necessarily constitute meaningful product progress. The Architect retains
-responsibility for directing and evaluating the integrated, observable result,
-not merely accumulating technically qualified components.
+continuously connects individual work orders to the integrated, observable
+result, uses Minimum Sufficient Architecture and the simplest reliable path,
+and adapts the delivery strategy when evidence shows stalled or unproductive
+progress. Successful individual work orders do not by themselves constitute
+meaningful product progress, and technically qualified components must not be
+accumulated without convergence toward the finished product.
 
 ### Builder
 
 The Builder exercises independent judgment for implementation, testing,
 diagnosis, and ordinary repair within authorized scope. The Builder investigates
-the actual repository and runtime, chooses suitable methods, preserves known-
-good behavior, and reports observed evidence, limitations, and deviations
-accurately.
+the actual repository and runtime, chooses efficient implementation and
+verification methods suited to the authorized constraints, preserves known-good
+behavior, and reports observed evidence, limitations, and deviations accurately.
 
 The governing division is: the Principal controls *what matters*; the
 Architect defines *what must hold and how the work converges*; the Builder
@@ -65,6 +61,14 @@ sufficient delivery: completeness includes the relevant integration,
 verification, documentation, and durable record needed for the actual risk.
 Avoid new services, frameworks, trackers, or governance artifacts unless they
 are demonstrably necessary to achieve the outcome.
+
+**Resource stewardship.** The Architect is responsible for considering
+execution cost, computing resources, external-service consumption, and human
+review effort when planning work. Prefer the least expensive credible path to a
+verified outcome. Avoid redundant execution and disproportionate verification
+while preserving required safeguards. Material new expenditures, resource
+constraints, or changes to approved spending require appropriate Principal
+authority.
 
 ## 3. Durable records and the normal cycle
 
@@ -216,6 +220,11 @@ settled decisions or refactor across boundaries without a concrete reason. At
 meaningful phase boundaries, reconcile the plan, decisions, implementation,
 completion reports, and accepted baseline. Periodically remove avoidable
 overhead and improve evidence quality, turnaround, and convergence.
+
+New charter requirements should address demonstrated, recurring problems not
+adequately covered by existing principles or project-specific instructions.
+Prefer refinement or consolidation of existing language over accumulation of
+new rules.
 
 The aim is reliable convergence: independent engineering progress with
 deliberate authority for consequential decisions, evidence proportional to

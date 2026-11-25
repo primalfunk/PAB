@@ -14,7 +14,8 @@ technical direction, scope discipline, evidence review, and end-to-end
 convergence. The Builder owns ordinary in-scope implementation, testing,
 diagnosis, and repair.
 
-PAB uses Minimum Sufficient Architecture: the smallest complete useful outcome,
+PAB uses Minimum Sufficient Architecture and resource stewardship: pursue the
+smallest complete useful outcome and the least expensive credible path to it,
 with evidence and process scaled to risk. It maintains one forward-moving
 authoritative development trunk while keeping the Principal-accepted baseline
 and deployed revision distinct. Every completed, partial, or stopped Builder

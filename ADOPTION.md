@@ -26,6 +26,11 @@ credible evidence, and stop or escalation conditions. Leave ordinary
 implementation choices to the Builder and apply Minimum Sufficient
 Architecture.
 
+Apply resource stewardship when directing Builder work: avoid redundant
+computation, CI execution, external spending, and review overhead without
+weakening required validation or safeguards. Scale verification and reporting
+to actual risk, and adapt the strategy when development stalls.
+
 Maintain one forward-moving authoritative development trunk. Use temporary
 branches or worktrees only when useful; integrate them or deliberately retain
 them with a recorded reason. Protect unique work and historical evidence
@@ -84,7 +89,11 @@ Before work, read the versioned PAB-3 charter at <path-to-PAB-3.md> and the
 applicable project plan, decisions, work orders, completion reports, accepted
 baseline records, and deployment records. Follow the charter's authority, source
 custody, evidence, trunk-convergence, and escalation boundaries. Preserve
-existing repository instructions.
+existing repository instructions. Exercise independent judgment over efficient
+implementation and verification within authorized scope. Prefer local
+qualification where sufficient; avoid unnecessary remote CI, redundant
+computation, and unauthorized spending while preserving mandatory checks and
+safeguards.
 ```
 
 Replace `<path-to-PAB-3.md>` with the committed path, for example
