@@ -24,24 +24,42 @@ review ZIP and one verified absolute Windows forward-slash link to it.
 
 ## The operating kit
 
-- [PAB-3 charter](PAB-3.md) - canonical operating model
-- [ADOPTION.md](ADOPTION.md) - ready-to-copy Architect adoption prompt and procedure
-- [PROJECT-SETTINGS.md](PROJECT-SETTINGS.md) - paste-ready ChatGPT Project Settings
-- [AGENTS.md](AGENTS.md) - concise Builder operating entry point
+- [PAB-3 charter](PAB-3.md) - canonical operating model and persistent context
+- [ADOPTION.md](ADOPTION.md) - repository bootstrap and manual fallback
+- [PROJECT-SETTINGS.md](PROJECT-SETTINGS.md) - paste-ready Architect settings
+- [AGENTS.md](AGENTS.md) - Builder instructions for repository integration
 
-Use `PAB-3.md`, `AGENTS.md`, and the project records in Builder workspaces.
-Use the adoption prompt and `PROJECT-SETTINGS.md` in the Architect-facing
-ChatGPT Project. Keep the repository as the durable technical authority and
-the Project as the communication hub.
+Retrieve the distribution files from one identified Git commit so the
+Architect and Builder use the same revision. Keep the target repository as the
+durable technical authority and the ChatGPT Project as the communication hub.
 
-## Adoption
+## Bootstrap a fresh Architect
 
-1. Give the Architect the prompt in `ADOPTION.md`.
-2. Commit the exact PAB-3 charter and minimal `AGENTS.md` directive in the
-   target Builder workspace, preserving existing project records and
-   safeguards.
-3. Paste `PROJECT-SETTINGS.md` into the Architect's Project Settings.
-4. Start a bounded work order and review its single ZIP handoff.
+Paste this standalone prompt into a fresh ChatGPT Project:
+
+```text
+Initiate PAB-3.0 adoption for this project from
+https://github.com/primalfunk/PAB. Using available authorized GitHub access,
+authenticated if required, resolve one full commit SHA and retrieve PAB-3.md,
+PROJECT-SETTINGS.md, AGENTS.md, and ADOPTION.md from that same revision. Follow
+ADOPTION.md and examine this target project where accessible without changing
+it. Return the exact charter for me to persist in Project context, ready-to-
+paste Architect Project Settings, a concise initial Builder order that installs
+the same revision without overwriting existing project instructions, and a
+status separating completed retrieval and analysis from Principal actions,
+Builder actions, conflicts, and access limitations. Do not claim to have
+changed Project Settings, persisted files, or completed repository adoption
+unless those results were actually available and verified. Do not change
+repository visibility or permissions.
+```
+
+Minimum access is read access to the canonical repository at the selected
+revision and, for inspection, whatever target-project context is already
+available to the Architect. Existing authenticated access supports private
+repositories; public visibility is not required. If GitHub is unavailable, the
+Principal can supply all four files from one identified revision. The Principal
+must be able to persist the charter and paste Project Settings, and the Builder
+must have authorized write access to integrate the target repository.
 
 Adoption changes the operating model, not the target project's product,
 source history, production environment, or protected baseline.
