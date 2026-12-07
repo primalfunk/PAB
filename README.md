@@ -3,22 +3,25 @@
 Portable operating charters for lightweight, evidence-based collaboration
 between a Principal, Architect, and Builder.
 
-PAB-3.0 is the sole active operating charter in this repository after
+PAB-3.1 is the sole active operating charter in this repository after
 successful promotion of this change.
 
 ## The model
 
 The Principal controls objectives, priorities, consequential decisions,
 acceptance, baseline promotion, and deployment authority. The Architect owns
-technical direction, scope discipline, evidence review, and end-to-end
-convergence. The Builder owns ordinary in-scope implementation, testing,
-diagnosis, and repair.
+technical direction, scope discipline, coordination, evidence review, and
+end-to-end convergence. The Builder exercises Maximal Builder Authority over
+in-scope implementation, testing, diagnosis, and repair.
 
-PAB uses Minimum Sufficient Architecture and resource stewardship: pursue the
-smallest complete useful outcome and the least expensive credible path to it,
-with evidence and process scaled to risk. It maintains one forward-moving
-authoritative development trunk and a governed lifecycle for material artifacts,
-while keeping the Principal-accepted baseline and deployed revision distinct.
+PAB pairs Minimum Sufficient Architecture with Maximal Builder Authority:
+Architects specify only what is needed for the complete outcome, while Builders
+make ordinary implementation decisions independently within authorized
+boundaries. It supports parallel Builders and cross-project Architect
+cooperation, with resource stewardship for cost, model capability, and
+execution speed. It maintains one forward-moving authoritative development
+trunk and a governed lifecycle for material artifacts, while keeping the
+Principal-accepted baseline and deployed revision distinct.
 Every completed, partial, or stopped Builder order produces one self-contained
 review ZIP and one verified absolute Windows forward-slash link to it.
 
@@ -38,7 +41,7 @@ durable technical authority and the ChatGPT Project as the communication hub.
 Paste this standalone prompt into a fresh ChatGPT Project:
 
 ```text
-Initiate PAB-3.0 adoption for this project from
+Initiate PAB-3.1 adoption for this project from
 https://github.com/primalfunk/PAB. Using available authorized GitHub access,
 authenticated if required, resolve one full commit SHA and retrieve PAB-3.md,
 PROJECT-SETTINGS.md, AGENTS.md, and ADOPTION.md from that same revision. Follow

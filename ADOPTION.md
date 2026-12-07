@@ -2,7 +2,7 @@
 
 The canonical distribution is
 [https://github.com/primalfunk/PAB](https://github.com/primalfunk/PAB).
-PAB-3.0 is the sole active operating charter in that repository. Adoption is
+PAB-3.1 is the sole active operating charter in that repository. Adoption is
 project-specific and preserves the target project's existing instructions,
 accepted decisions, safeguards, baselines, and authoritative lineage.
 
@@ -53,7 +53,7 @@ unless the action and resulting state were actually available and verified.
 Customize only the target-specific details and the selected full revision:
 
 ```text
-Adopt PAB-3.0 in this repository from
+Adopt PAB-3.1 in this repository from
 https://github.com/primalfunk/PAB at commit <full-commit-sha>.
 
 Before editing, inspect the actual repository, applicable instructions,
