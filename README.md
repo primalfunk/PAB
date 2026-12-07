@@ -3,8 +3,7 @@
 Portable operating charters for lightweight, evidence-based collaboration
 between a Principal, Architect, and Builder.
 
-PAB-3.1 is the sole active operating charter in this repository after
-successful promotion of this change.
+PAB-3.1 is the sole active operating charter in this repository.
 
 ## The model
 
