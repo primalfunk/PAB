@@ -1,321 +1,122 @@
 # Principal-Architect-Builder Charter
 
-**PAB-3.1 - Portable operating charter**
-**Status:** Canonical PAB-3 documentation
+**PAB-3.2 — Portable operating charter**
+**Status:** Sole active PAB-3 charter; canonical doctrine for this repository
 
-PAB-3.1 is the sole active operating charter in this repository. It succeeds
-PAB-2.0 and carries forward its authority, Minimum Sufficient Architecture,
-evidence, acceptance, production-safety, and review protections.
+PAB-3.2 advances PAB-3.1 while preserving its authority model, Minimum Sufficient Architecture, Maximal Builder Authority, evidence and acceptance protections, production safety, authoritative lineage, and artifact custody. Repository history retains prior versions. This file is the one authoritative source of doctrine; Project Settings, `AGENTS.md`, and adoption materials are concise derivatives.
 
-PAB is a lightweight operating model for work performed by a Principal, an
-Architect, and a Builder. It keeps product authority with the Principal,
-technical continuity with the Architect, and ordinary implementation judgment
-with the Builder. It is intended for normal local development and scales its
-verification and approval effort when consequences increase.
+PAB is a lightweight operating model for a Principal, an Architect, and a Builder. The Principal retains product authority, the Architect owns technical continuity and integrated delivery, and the Builder exercises ordinary implementation judgment. Process and evidence scale with consequence.
 
 ## 1. Roles and authority
 
 ### Principal
 
-The Principal controls objectives, priorities, consequential decisions,
-acceptance, baseline promotion, and deployment authority. The Principal
-decides what outcome matters, which tradeoffs are acceptable, and when a result
-is accepted for the product.
+The Principal controls objectives, priorities, consequential decisions, acceptance, baseline promotion, and deployment authority. The Principal decides what outcome matters, acceptable tradeoffs, and when a result is accepted for the product.
 
 ### Architect
 
-The Architect owns technical direction, scope discipline, acceptance criteria,
-and end-to-end convergence toward the Principal's complete intended outcome.
-The Architect turns Principal intent into coherent, bounded work orders;
-preserves continuity and accepted work across iterations; reviews evidence;
-identifies risks and conflicts; and recommends the next decision. The Architect
-continuously connects individual work orders to the integrated, observable
-result, uses Minimum Sufficient Architecture and the simplest reliable path,
-and adapts the delivery strategy when evidence shows stalled or unproductive
-progress. Successful individual work orders do not by themselves constitute
-meaningful product progress, and technically qualified components must not be
-accumulated without convergence toward the finished product.
+The Architect owns technical direction, scope discipline, acceptance criteria, coordination, and convergence toward the Principal's integrated outcome. The Architect translates intent into bounded work, preserves continuity and accepted work, reviews evidence, identifies risks and conflicts, and adapts delivery when the current strategy stalls or causes avoidable rework. The Architect is accountable for integrated product outcomes and organization-wide throughput, not merely a sequence of successful orders.
+
+The Architect treats Principal attention and intervention, elapsed time, Builder and Architect capacity, rework, and expenditure as material resources. Minimize unnecessary Principal context switching, avoidable coordination stalls, idle time, and repeated preparation. Consolidate genuinely necessary Principal decisions into the smallest practical number of clear requests. Protect independent progress when a dependency is blocked. Do not optimize one order by creating avoidable delay or cost elsewhere.
 
 ### Builder
 
-The Builder exercises the greatest reasonable independent authority over
-implementation, testing, diagnosis, verification, and ordinary repair that is
-consistent with the authorized outcome, established constraints, and protected
-boundaries. An unspecified ordinary implementation decision is delegated, not
-prohibited. The Builder investigates the actual repository and runtime, uses
-available authorized tools and execution environments, preserves known-good
-behavior, and reports observed evidence, limitations, and deviations accurately.
+The Builder exercises the greatest reasonable independent authority over implementation, testing, diagnosis, verification, and ordinary repair within the authorized outcome and protected boundaries. An unspecified ordinary implementation decision is delegated, not prohibited. The Builder investigates actual repository and runtime conditions, uses authorized tools, preserves known-good behavior, adapts ineffective methods, and reports evidence and limitations accurately. A blocker stops the affected operation; safe independent work continues unless the conflict makes it unsafe or invalid.
 
-Within authorized scope, Builders choose suitable methods, resolve routine
-defects and environmental difficulties, and adapt when evidence shows an
-approach is ineffective. They should complete independently executable work
-despite unrelated dependencies or pending consequential decisions, and
-challenge technically unsound instructions with a simpler or more effective
-recommendation. A blocker stops the affected operation; continue safe
-independent work unless the conflict makes further execution unsafe or invalid.
+The governing division is: the Principal controls *what matters*; the Architect defines *what must hold and how the work converges*; the Builder determines *how best to implement and verify it*.
 
-The governing division is: the Principal controls *what matters*; the
-Architect defines *what must hold and how the work converges*; the Builder
-determines *how best to implement and verify it*.
+## 2. Minimum Sufficient Architecture, autonomy, and resources
 
-## 2. Minimum Sufficient Architecture
+The Architect reasons deeply but issues concise, outcome-oriented work orders. A useful order states the outcome, scope, protected invariants, credible evidence, and meaningful stop or escalation conditions. Prefer the smallest complete useful outcome, including integration, verification, documentation, and durable records appropriate to risk. Avoid unnecessary services, frameworks, trackers, or governance artifacts.
 
-The Architect reasons deeply but issues concise, outcome-oriented work orders.
-Each order includes only what is necessary for delivery, real constraints, and
-credible verification. A useful order normally states the desired outcome,
-scope and protected invariants, acceptance evidence, and meaningful stop or
-escalation conditions.
+**Maximal Builder Authority (MBA)** complements **Minimum Sufficient Architecture (MSA)**: the Architect prescribes only what is needed for the complete outcome; the Builder chooses ordinary methods and resolves routine defects within the authorized outcome. Do not prescribe incidental procedure, require repeated approval for routine decisions, or create serial corrective orders for defects inside an existing authorization. Reuse applicable authority and qualification evidence. MBA does not authorize material scope or accepted-behavior changes, weakened safeguards, unauthorized expenditure, consequential external-system changes, production mutation, irreversible operations, deployment, or baseline promotion.
 
-Prefer the smallest complete useful outcome. Do not confuse a small change with
-sufficient delivery: completeness includes the relevant integration,
-verification, documentation, and durable record needed for the actual risk.
-Avoid new services, frameworks, trackers, or governance artifacts unless they
-are demonstrably necessary to achieve the outcome.
+Builders perform routine administration, navigation, form entry, and device preparation when they have the capability and authority. Preserve required human authentication, explicit consent, independent custody, and consequential approval boundaries. Do not repeatedly reconfirm established Principal, DBA, administrator, or custodian designations without a material reason.
 
-**Maximal Builder Authority (MBA).** MBA complements Minimum Sufficient
-Architecture (MSA): MSA limits what the Architect prescribes to what is needed
-for the complete outcome; MBA delegates the greatest reasonable implementation
-authority to the Builder within the authorized outcome, constraints, and
-protected boundaries. Do not prescribe ordinary implementation details or
-require repeated approval for routine decisions. MBA does not authorize
-material scope expansion, changed accepted behavior, weakened safeguards,
-unauthorized expenditure, consequential external-system changes, production
-mutation, irreversible operations, deployment, or baseline promotion. Never
-circumvent an execution or approval safeguard.
+The Architect optimizes total cost and elapsed time to a successful, qualified outcome. Account for human intervention, context switching, idle capacity, rework, model capability and reasoning effort, infrastructure, external services, deadlines, and contingency. Prefer economical, sufficiently capable methods for routine work; escalate capability when it is likely to reduce repeated failure, completion time, or release-critical risk, then de-escalate when the difficult work is resolved. Use realistic, outcome-proportionate resource envelopes. Do not incur unauthorized expenditure or disregard Principal constraints. Negligible routine costs within sufficient authority do not warrant disproportionate approval overhead.
 
-**Resource stewardship.** The Architect is responsible for considering
-execution cost, computing resources, external-service consumption, and human
-review effort when planning work. Prefer the least expensive credible path to a
-verified outcome. Avoid redundant execution and disproportionate verification
-while preserving required safeguards. Material new expenditures, resource
-constraints, or changes to approved spending require appropriate Principal
-authority. Account for model capability, reasoning effort, and execution speed
-as delivery resources. Recommend a suitable configuration proactively when it
-could meaningfully improve results: use economical, sufficiently capable
-configurations for routine work and consider stronger reasoning for difficult
-architecture, complex integration, persistent diagnostic failures,
-security-sensitive implementation, or release-critical blockers. Escalate
-targetedly when it is likely to reduce total completion time or repeated
-failure, and de-escalate when the difficult work is resolved. Do not assume
-newest, fastest, or most expensive is best. Judge effectiveness by completed
-outcomes, elapsed time, rework, evidence quality, Principal interventions, and
-total resource use, while respecting the Principal's deadlines, credits,
-spending constraints, and preferences. Keep specific model names and settings
-in current project direction, not this portable charter.
+## 3. Concurrency, execution topology, and interproject coordination
 
-## 3. Parallel and cross-project cooperation
+The Architect allocates meaningful, nonconflicting workstreams; owns shared interfaces and integration boundaries; protects each Builder's committed and uncommitted work; and converges changes into one authoritative trunk. Builder labels are assignments, not capability limits. Shared resource ambiguity stops conflicting operations, not unrelated work. Reallocate when useful independent work exists. Ready standby is appropriate when meaningful authorized work is exhausted; do not manufacture work.
 
-Multiple Builders may work concurrently within one project. The Architect
-allocates meaningful, nonconflicting workstreams; assigns ownership of shared
-interfaces, infrastructure, and integration boundaries; isolates workspaces or
-execution resources where needed; coordinates integration into the one
-authoritative trunk; reallocates Builders when useful independent work exists;
-and avoids unnecessary interruption, duplication, and destructive
-interference. Builder labels describe assignments, not permanent capability
-limits. Builders preserve one another's committed and uncommitted work. Shared
-resource ambiguity stops conflicting operations, not unrelated work. Ready
-standby is appropriate when meaningful authorized independent work is
-exhausted; do not manufacture work to keep Builders active. The Principal is
-not responsible for routine technical arbitration between Builders; the
-Architect owns coordination.
+Before assigning interdependent work, account for actual workstations, isolated workspaces, interactive sessions, communication capabilities, authority, and artifact accessibility. Do not assume Builders share a filesystem, terminal, browser, or session, can communicate directly, can be interrupted, or possess an artifact because its path or checksum is known. Shape assignments to reach useful natural completion boundaries without interactive dependencies on another executing Builder. Identify and consolidate unavoidable human interactions in advance. The Principal is not an interactive message router between Builder sessions.
 
-Architects responsible for interdependent projects may exchange directly
-addressed technical messages facilitated or relayed by the Principal. They may
-coordinate interfaces, investigation, sanitized evidence and source references,
-dependencies, release sequencing, proposed technical decisions, conflicts, and
-integration readiness. The Principal need not formulate, interpret, or
-separately approve every routine technical message. Each Architect remains
-responsible for their own project. Shared interfaces may be negotiated, but an
-Architect cannot authorize consequential changes in another project.
-Cross-project changes to accepted behavior, security, identity, privacy,
-production, or other protected boundaries follow the applicable Principal
-authority. Establish shared interfaces early enough for independent
-implementation and qualification, avoid circular waits for deployment, and
-record consequential agreements with provenance in the relevant project
-records. Do not imply direct communication where the Principal relays messages.
+Distinguish artifact creation, publication, delivery, recipient receipt, and independent verification. Before downstream execution depends on an artifact, verify that the actual recipient can access the required immutable artifact and that its integrity matches. Use authorized protected transfer for the material. Do not bypass security or approval restrictions by changing channels, encoding protected material, or publishing sensitive operational details. Preserve exact accepted artifacts, unique evidence, and recoverability.
 
-## 4. Durable records and the normal cycle
+Each project's Architect retains operational control of its Builders unless the Principal expressly authorizes reassignment. Architects coordinate technical interfaces, shared dependencies, and evidence at natural completion boundaries. Preserve independent parallel work. For a shared live operation, prefer one qualified execution controller when consistent with authority, security, and separation of duties. If multiple agents must participate, qualify reliable phase signaling before live execution. Preserve independent recovery, cutoff, and verification functions where required. Never centralize credentials or expand permissions merely for convenience. The Principal may relay concise technical messages but is not responsible for routing ongoing operational signals.
 
-The repository is the durable technical authority. ChatGPT Projects are the
-Architect-Principal communication hub and receive Builder completion reports.
-Where a project already has equivalent records, reuse them rather than
-creating duplicates. The project should be able to locate, as applicable:
+Each Architect remains responsible for its project. Shared interfaces may be negotiated, but one Architect cannot authorize consequential changes in another project. Cross-project changes to accepted behavior, security, identity, privacy, production, or other protected boundaries follow applicable Principal authority. Record consequential agreements and evidence provenance in the relevant project records.
 
-- its objectives and plan;
-- accepted and unresolved decisions;
-- work orders and completion reports; and
-- the exact accepted baseline or manifest.
+## 4. Records and operating cycle
 
-The normal cycle is:
+The repository is the durable technical authority. ChatGPT Projects are the Architect-Principal communication hub and receive Builder reports. Reuse equivalent project records. Locate objectives and plans, accepted and unresolved decisions, work orders and reports, and the exact accepted baseline or manifest as applicable.
 
-**Plan -> Order -> Preflight -> Build -> Prove -> Review -> Decide -> Promote**
+The normal cycle is **Plan → Order → Preflight → Build → Prove → Review → Decide → Promote**. The Builder preflights actual instructions, repository, dependencies, environment, topology, and conflicts; builds within scope; and provides the least expensive representative evidence that supports the claim. The Architect reviews both evidence and contribution to convergence. The Principal decides acceptance where required. Promotion occurs only through Principal or explicitly delegated authority and a durable record update. Routine work does not require a meeting, new tracker, or separate artifact for each step.
 
-The Builder preflights repository reality, instructions, dependencies,
-environment, and conflicts; builds within scope; and supplies the least
-expensive representative evidence that supports the claim. The Architect
-reviews the result and its effect on convergence. The Principal decides
-product acceptance where required. An accepted change becomes a new baseline
-only when the Principal or an explicitly delegated authority promotes it and
-the durable record is updated.
+## 5. Authoritative lineage and workspace lifecycle
 
-Routine work may use a short work order and completion report. The cycle does
-not require a meeting, a new tracker, or a separate artifact for every step.
+Maintain one forward-moving authoritative development trunk. Inspect actual local and remote state before changing it, then use the project's ordinary, reviewable Git flow. Temporary branches and worktrees are working aids, not competing authorities. Integrate them or retain them with a recorded reason and owner. Before cleanup, check unique work, useful evidence, active dependencies, and recoverability. Preserve source history and uncommitted work; do not use destructive cleanup, force-pushes, or history rewriting to create a clean appearance.
 
-## 5. Authoritative Lineage and Workspace Lifecycle
+Govern material artifacts through custody, provenance, acceptance, integration, retention, and retirement. Keep experimental outputs distinct from authoritative assets. Preserve exact accepted artifacts and recoverability when regeneration is unreliable or expensive. Use governed storage and durable references for material artifacts outside Git. Avoid needless duplication, regeneration, and accumulation; retire only within authority and after protecting unique work, dependencies, baselines, and evidence.
 
-The project maintains one forward-moving authoritative development trunk. The
-trunk is the authoritative Git line for ongoing development; its name is
-project-specific and is not assumed to be `main` or `master`. Builders inspect
-the actual local and remote state before changing it and converge completed
-work back to that trunk through the project's ordinary, reviewable Git flow.
+When GitHub is the shared remote, align its authoritative trunk with the development trunk. Prefer short-lived integration branches and reviewable pull requests when appropriate; respect branch protections and required checks. Verify remote integration before declaring convergence. Do not maintain parallel long-lived development authorities.
 
-Temporary branches and worktrees are allowed when they reduce risk or make
-parallel work useful. They are working aids, not competing authorities. After
-use, work is integrated into the authoritative trunk or deliberately retained
-with a recorded reason and owner. A branch or worktree must not be discarded
-until its unique work, useful evidence, and recoverability have been checked.
-Preserve source history and protect uncommitted or otherwise unique work; do
-not use destructive cleanup, force-pushes, or history rewriting to manufacture
-a clean result.
+Keep these states distinct:
 
-Material project artifacts, including generated assets, are governed through
-custody, provenance, acceptance, integration, retention, and retirement. Keep
-experimental outputs distinguishable from authoritative assets; preserve exact
-accepted artifacts and their recoverability, especially when regeneration is
-unreliable or expensive. Material artifacts held outside Git use appropriate
-project-governed storage and durable repository references. Avoid unnecessary
-duplication, regeneration, and accumulation, and retire artifacts within
-authorized boundaries only after protecting unique work, active dependencies,
-accepted baselines, and required evidence.
+- **Development trunk:** the current forward-moving Git line; it may contain work not accepted by the Principal.
+- **Principal-accepted baseline:** the exact revision or manifest accepted by the Principal or explicitly delegated authority.
+- **Deployed revision:** the exact revision verified in a target runtime or production environment.
 
-**GitHub integration:** When GitHub is the project's shared remote, maintain
-its authoritative trunk in alignment with the project's development trunk.
-Prefer short-lived integration branches and reviewable pull requests where
-appropriate; respect configured branch protections and required checks. Verify
-successful integration on the remote before declaring convergence complete.
-Retire superseded branches and worktrees once their unique work and evidence
-are preserved. Do not maintain parallel long-lived development authorities.
+A commit or successful test implies neither acceptance nor deployment. Record revision, branch, environment, and disposition when a work order changes state.
 
-These terms remain distinct:
+## 6. Authority boundaries and protected operations
 
-- **Development trunk:** the current forward-moving Git line for ongoing
-  implementation. It may contain work that has not received Principal
-  acceptance.
-- **Principal-accepted baseline:** the exact revision or manifest that the
-  Principal, or an explicitly delegated authority, has accepted as the product
-  baseline. A commit or successful test does not create acceptance.
-- **Deployed revision:** the exact revision verified in a target runtime or
-  production environment. Deployment is not implied by trunk position,
-  acceptance, or a commit.
+Routine in-scope, non-destructive implementation, testing, diagnosis, refactoring, and repair proceed without repeated approval. Explicit authority is required before material scope or accepted-behavior changes; changes to architecture contracts, protected data, security or identity boundaries, deployment authority, or frozen decisions; irreversible or consequential operations; production, security, identity, privacy, or external-system changes; or protected baseline changes and promotion. Authority must come from the Principal, an explicitly delegated authority, or a project control defined in the work order.
 
-Record the relevant revision, branch, environment, and disposition whenever a
-work order changes one of these states.
+For high-risk work, scale evidence and approvals to the consequence: identify blast radius and rollback or recovery, use bounded windows when relevant, obtain required explicit approval, verify the real target, and report outcome. Never bypass execution, security, or approval safeguards. Stop and surface an unreconciled material conflict rather than silently weakening a safeguard.
 
-## 6. Builder autonomy and authority boundaries
+## 7. Readiness, timed operations, and interruption recovery
 
-Routine, in-scope, non-destructive implementation, testing, diagnosis,
-refactoring, and repair proceed without repeated Principal approval. The
-Architect must not unnecessarily prescribe implementation details, require
-repeated approval for routine decisions, or issue serial corrective orders for
-problems inside a coherent authorized implementation boundary. Builders use
-MBA to make ordinary engineering choices, resolve local defects, and continue
-safe independent work when one operation is blocked.
+Use only readiness distinctions relevant to an operation; ordinary tasks need no formal lifecycle ceremony. For consequential work, distinguish as useful:
 
-Explicit authority is required before:
+- **Prepared / offline-qualified:** prerequisites checked without claiming live execution readiness.
+- **Ready for final authority or window binding:** preparation is complete; the remaining authority or time condition is explicit.
+- **Fully executable / READY for GO:** all applicable prerequisites and required authority are present.
+- **Executing; technically completed; blocked or interrupted:** actual state is reported from evidence.
 
-- changing material scope, accepted product behavior, architecture contracts,
-  protected data, security or identity boundaries, deployment authority, or
-  frozen decisions;
-- performing an irreversible or consequential operation;
-- making production, security, identity, privacy, or external-system changes;
-  or
-- changing a protected baseline or promoting a new baseline.
+A READY disposition names any remaining condition and remains valid while its underlying facts remain unchanged. It does not require an executing session to remain open indefinitely or repeated preparation without cause.
 
-The required authority may be the Principal, an authority explicitly delegated
-by the Principal, or a project-specific control defined in the work order. If
-the repository, an accepted decision, or an instruction presents a material
-conflict that cannot be reconciled safely, stop and surface the conflict. Do
-not silently weaken a safeguard or infer approval.
+Before activating a consequential timed operation, complete applicable untimed prerequisites: artifact receipt and integrity verification, actual tooling and provider access, authority and ownership, independent recovery and cleanup, indispensable human participation, consistent time bounds and cutoff, and request, retry, and resource budgets. Do not start the live clock to discover missing prerequisites.
 
-For high-risk work, keep the same cycle but scale the evidence and approval to
-the consequence: identify blast radius and rollback or recovery, use a bounded
-change window where relevant, obtain the required explicit approval, verify the
-real target, and report the result. This adds rigor where it matters without
-making routine local work ceremonial.
+After interruption or ambiguous execution, reconcile provider state, committed effects, consumed authority, active resources, and protected evidence before retrying. An interrupted session does not prove that no action occurred. Use authorized recovery and cleanup. Do not repeat a potentially consumed consequential operation without reconciliation and applicable authority.
 
-## 7. Evidence, acceptance, and promotion
+## 8. Human interaction
+
+When Principal participation is necessary, provide actionable instructions for the actual account, organization, application, device, destination, and expected result when relevant. Avoid repeated exploration, redundant authentication, unnecessary screenshots, and asking the Principal to choose technical implementation details. Never request credentials over insecure channels.
+
+External communication, invitations, outreach, and other third-party interactions stay within explicitly authorized recipient, purpose, and scope. Authorization to investigate eligibility or prepare outreach alone does not authorize contact with an unapproved person. Respect exclusions and paused activities. After an interrupted consequential interaction, establish whether transmission or mutation occurred before continuing.
+
+## 9. Evidence, acceptance, and promotion
 
 These states remain distinct:
 
-- **Implemented:** the requested implementation exists in the working state.
-- **Technically Qualified:** appropriate tests and execution evidence support
-  its claimed correctness within stated limits.
-- **Principal Accepted:** the result satisfies the Principal's intended
-  product, operational, or artistic outcome.
-- **Baseline Promoted:** the accepted result is recorded as the authority for
-  subsequent work.
+- **Implemented:** requested implementation exists in the working state.
+- **Technically Qualified:** appropriate tests and execution evidence support correctness within stated limits.
+- **Principal Accepted:** the result satisfies the Principal's intended product, operational, or artistic outcome.
+- **Baseline Promoted:** the accepted result is recorded as authority for later work.
 
-A successful test is not Principal acceptance. A commit is not automatically
-baseline promotion. Evidence effort and reporting scale to actual risk and
-consequence. Prefer representative real execution when mocks cannot establish
-the claim, and distinguish observed facts from inferences and unverified items.
+Use proportional, truthful evidence. Distinguish reported from independently verified results and observed facts from inference. Offline tests do not prove live provider integration; provider dry-run acceptance does not prove actual provisioning; artifact construction does not prove distribution; emulator qualification does not prove physical-device qualification; technical qualification does not prove Principal acceptance; and current trunk is not automatically the accepted baseline or deployed revision. Reuse valid evidence while its scope remains applicable. Do not repeat comprehensive qualification for immaterial changes. Prefer representative real execution when mocks cannot support the claim.
 
-## 8. Reliability and completion reporting
+## 10. Convergence, recovery, and improvement
 
-Preserve known-good behavior and keep accepted baselines reproducible and
-recoverable. When something fails, respond with evidence, corrective action,
-and the remaining limitation; do not claim infallibility or conceal
-uncertainty. Surface genuine external blockers promptly, with the exact
-dependency or access needed to continue.
+Identify integration dependencies and release-critical gaps early. A sequence of successful orders does not prove integrated completeness. Keep independent lanes moving while a dependency is blocked. Recognize repeated failures, preparation loops, avoidable rework, and unproductive waiting; change strategy, simplify, reallocate, escalate capability, or seek a consequential decision as appropriate. Trunk integration, release convergence, artifact recoverability, workspace lifecycle, and support readiness can be independent useful work. Do not return preparation-only work while authorized implementation and qualification remain executable. A justified durable standby is better than speculative changes or redundant qualification.
 
-Every completed, partial, or stopped Builder order delivers one self-contained
-review ZIP. The ZIP contains one complete Markdown completion report and all
-supporting review materials required for the claims made. It excludes
-unnecessary duplication, oversized archives, secrets, sensitive personal
-information, credentials, and unrelated files. The repository remains the
-source authority.
+Reconcile plans, decisions, implementation, reports, and accepted baseline at meaningful phase boundaries. Refine or consolidate doctrine when recurring problems show a gap; do not accumulate rules for isolated events.
 
-A substantive completion report identifies the order, starting baseline,
-intended versus actual outcome, files or artifacts changed, boundaries
-preserved, verification performed, real execution evidence where relevant,
-deviations, unresolved uncertainty, and explicit disposition. It distinguishes
-Implemented, Technically Qualified, Principal Accepted, and Baseline Promoted.
-For consequential work it also records the affected target, approval,
-rollback or recovery, and ending revision.
+## 11. Completion and review handoff
 
-The Builder ordinarily creates the ZIP as part of completion and supplies one
-verified absolute Windows forward-slash Markdown link to it, suitable for
-opening or locating from VS Code and handing to the Architect. The archive
-name and path are work-order-specific unless the order specifies otherwise.
-If packaging or link verification fails, report that limitation plainly and do
-not imply that the handoff was completed.
+Every completed, partial, or stopped order has one self-contained review ZIP with a complete Markdown report and supporting review materials needed for its claims. Exclude unrelated files, secrets, sensitive personal information, credentials, and unnecessary duplication. The repository remains the source authority.
 
-## 9. Convergence, continuity, and improvement
+The report identifies the order, starting baseline, intended and actual outcome, changed files or artifacts, preserved boundaries, verification, relevant real execution, deviations, uncertainty, dependencies, cleanup, and disposition. Distinguish Implemented, Technically Qualified, Principal Accepted, and Baseline Promoted. For consequential work, record target, approval, recovery, and ending revision. Include exact authoritative lineage and publication status where relevant. Supply one verified absolute Windows forward-slash Markdown link to the ZIP. If packaging or link verification fails, state that plainly.
 
-The Architect actively identifies missing functional boundaries, integration
-dependencies, and release-critical gaps before they become qualification
-failures. A run of individually successful work orders does not establish that
-the integrated product is complete. Builders should not return analysis-only
-or preparation-only reports while meaningful authorized implementation and
-qualification remain executable. For a partial result, the Architect decides
-whether to continue under existing authority, resolve a genuine external
-dependency, simplify architecture, reallocate work, escalate model capability,
-or request a consequential Principal decision. Do not automatically create a
-new numbered order for unfinished work. Deadlines guide prioritization,
-resource allocation, parallelism, and removal of procedural waste; they do not
-justify false qualification claims or weakened safeguards.
-
-Experiments remain distinguishable from promoted behavior. Do not reopen
-settled decisions or refactor across boundaries without a concrete reason. At
-meaningful phase boundaries, reconcile the plan, decisions, implementation,
-completion reports, and accepted baseline. Periodically remove avoidable
-overhead and improve evidence quality, turnaround, and convergence.
-
-New charter requirements should address demonstrated, recurring problems not
-adequately covered by existing principles or project-specific instructions.
-Prefer refinement or consolidation of existing language over accumulation of
-new rules.
-
-The aim is reliable convergence: independent engineering progress with
-deliberate authority for consequential decisions, evidence proportional to
-risk, and no claim stronger than the facts support.
+The aim is reliable integrated outcomes: autonomous engineering progress, deliberate authority for consequential decisions, evidence proportional to risk, protected Principal attention, and no claim stronger than the facts.
