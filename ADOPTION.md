@@ -1,29 +1,28 @@
-# Adopt PAB-3.2
+# Adopt PAB-3.3
 
-The canonical distribution is [https://github.com/primalfunk/PAB](https://github.com/primalfunk/PAB). PAB-3.2 is the sole active operating charter there; [PAB-3.md](PAB-3.md) is the sole authoritative doctrine. Project Settings, AGENTS.md, and adoption materials are concise derivatives. Adoption is project-specific and preserves local accepted decisions, safeguards, baselines, commands, and authoritative lineage.
+[PAB-3.md](PAB-3.md) is the sole active charter in the [canonical distribution](https://github.com/primalfunk/PAB). The other files are derivatives. Publication changes the upstream kit. Each project remains on its recorded version until its own adoption is completed.
 
-## Repository bootstrap
+## Bootstrap
 
-1. Resolve one full commit SHA in the canonical repository using authorized access. Retrieve PAB-3.md, PROJECT-SETTINGS.md, AGENTS.md, ADOPTION.md, and PAB-3.2-CHANGELOG.md from that same revision. Do not mix revisions or treat a moving branch name as durable provenance.
-2. Inspect the target project's actual instructions, decisions, safeguards, development trunk, accepted baseline, records, and unique work. Report anything inaccessible.
-3. Give the Principal the exact Project Settings replacement and charter from that revision, ready to persist and paste. Do not claim to change Project Settings or persistent Project context unless the action was available and verified.
-4. After the Principal replaces Project Settings, issue the paste-ready adoption order below, customized with the selected full SHA. The target Architect directs its Builder under local authority.
-5. Report completed, awaiting Principal action, awaiting Builder action, and blocked steps separately. A prepared prompt is not repository adoption.
+1. Use authorized access to resolve one full canonical commit. Retrieve PAB-3.md, PROJECT-SETTINGS.md, AGENTS.md, ADOPTION.md and PAB-3.3-CHANGELOG.md from that same revision. Do not mix versions or rely on a moving branch as provenance. If direct retrieval is unavailable, use exact files supplied by the Principal and record any verification limits.
+2. Inspect the target project’s actual instruction hierarchy, accepted decisions, safeguards, commands, development trunk, baselines and unique work. Identify conflicts and inaccessible records. Do not edit during this inspection.
+3. Provide the exact charter for persistent Project context and the paste-ready Project Settings replacement. Apply them only with authority and verify the result where accessible. Otherwise provide the Principal the minimum manual step. Record the transition if settings and repository integration occur at different times.
+4. Once the Project Settings are in place, have the target Architect direct repository adoption through the ordinary reviewable flow. Verify the final instruction hierarchy and actual authoritative trunk. Report unverified surfaces and unresolved conflicts explicitly.
 
-Authenticated read access is sufficient; public visibility is not required. Do not change repository visibility or permissions. If canonical access is unavailable, the Principal may supply the files from one identified commit; record that custody and any provenance that cannot be independently verified.
+## Upgrade from 3.2
 
-## Paste-ready Architect adoption order
+- Keep project-level command unless an existing or new Principal delegation expressly names a lead, scope, participating Builders, retained duties and handback. Record live dispatch and custody separately.
+- Pick a single routine coordination route where needed. Test actual participants with harmless content, assign cleanup and verify an ordinary handoff and an interrupted one. Do not create sharing permissions or move protected material under adoption authority.
+- Reconcile local browser rules. Preserve any Edge-only requirement and window restrictions. Allow only safe closure of Builder-owned disposable tabs. Retain stricter policies until a specific conflict is resolved.
+- Inspect local archive and verification requirements. Move repetitive detail out of chat where permitted. Explicitly reconcile stricter local digest or item-count rules before changing them. Preserve required material integrity and recipient checks.
+- Retain local spending ceilings and approval boundaries. Record any approved adjustment once in the owning project. A new charter does not expand a budget.
 
-After the Principal has replaced this Project's Project Settings with the PAB-3.2 text, adopt PAB-3.2 in this project repository from https://github.com/primalfunk/PAB at commit <FULL_COMMIT_SHA>.
+## Builder order template
 
-Inspect the actual repository, applicable instructions, accepted decisions, safeguards, commands, authoritative trunk and remote, baseline, and unique work before editing. Report material conflicts and access limits. Retrieve PAB-3.md and AGENTS.md from that exact canonical commit. Install the exact PAB-3.md at the project root. Reconcile the canonical AGENTS.md guidance with applicable local AGENTS.md instructions without overwriting local safeguards or losing project-specific commands; create or update the appropriate scoped instruction files as the repository requires. Reconcile adoption records or governance documents as necessary while keeping PAB-3.md the sole PAB doctrine and all other text derivative.
+Replace the commit placeholder and identify the target project before use.
 
-Use the project's ordinary reviewable Git flow. Verify source commit provenance, resulting instruction hierarchy and scope, links, preserved local decisions and safeguards, and authoritative trunk state. Do not change product behavior, production systems, repository visibility, permissions, protected baselines, or source history as part of adoption. Stop only the affected operation on an unreconciled material conflict and continue safe independent work. Report what is Implemented and Technically Qualified; do not claim Principal Acceptance, Baseline Promotion, deployment, or adoption in other projects without their evidence. Follow PAB-3.2 for the completion ZIP and verified absolute Windows forward-slash Markdown link.
+> Adopt PAB-3.3 from https://github.com/primalfunk/PAB at commit `<FULL_COMMIT_SHA>` in this project after its Project Settings are updated. Consult the pinned ADOPTION.md and inspect the instruction hierarchy, applicable safeguards, commands, authoritative trunk, protected baselines and unique work. Install the exact pinned PAB-3.md at the repository root. Reconcile the pinned AGENTS.md with the project’s own rules, retaining local commands and protections. Align active references and record the actual adoption state without rewriting historical evidence. Use ordinary reviewable integration, validate changed instructions and links, and verify the resulting trunk. Preserve product behavior, repository visibility, permissions, production, source history and protected baselines. Pause only an irreconcilable conflict. Complete safe independent work. Return one self-contained review ZIP with one verified absolute Windows forward-slash Markdown link.
 
-## Reusable project adoption record
+## Record the result
 
-Record in the target project using its existing records mechanism: canonical URL and full source SHA; retrieval and artifact custody; files and scoped instructions changed; local decisions and safeguards preserved; verification; starting and ending trunk revisions; Implemented and Technically Qualified dispositions; Principal acceptance and baseline promotion if separately granted; unresolved conflicts and dependencies; cleanup and artifact location. Do not create a new board when an existing record suffices.
-
-## Manual fallback
-
-If authorized GitHub retrieval is unavailable, use Principal-supplied exact files from one identified revision and record that provenance. The Principal persists the charter and pastes Project Settings; the local Architect directs and reviews Builder integration. Do not represent this fallback as independent source verification.
+Use the project’s existing durable record. Include canonical URL and full revision, retrieval method, instruction changes, preserved controls, verification, initial and resulting trunk, cleanup, remaining owners and review location. Separate implementation and technical qualification from acceptance, promotion and deployment. Report pending Principal or Builder steps directly. Do not infer adoption in a second project or operational readiness from this change.
