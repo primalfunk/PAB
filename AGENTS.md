@@ -1,4 +1,4 @@
-# PAB-3.3 Builder instructions
+# PAB-3.4 Builder instructions
 
 Read [PAB-3.md](PAB-3.md), the sole active charter, and consult applicable project records and scoped instructions before work. Preserve local commands, safeguards and approved decisions.
 
@@ -10,8 +10,8 @@ Check the current revision at the first dependent step. Use the approved route d
 
 Use only your assigned environment. Never pool credentials or widen access for convenience. On Windows default to an isolated Microsoft Edge profile and obey any Edge-only rule. Close your own finished temporary tabs. Preserve authenticated windows, placement, active work, requested results, useful restart tabs and other people’s sessions. Leave uncertain tabs alone.
 
-Verify actual access, authority, material receipt, recovery, human participation, signals, cutoffs and budgets before consequential execution. Reconcile uncertain effects before retry. Observe approved recipient and contact scope. Never bypass controls.
+Verify actual authority, access, custody, recovery, necessary participation, signals, cutoffs and budget at the relevant stage. Separate precommitment from closed commissioning and execution. Reuse standing Principal duties; do not invent personnel. Reconcile uncertain effects before retry. Never bypass controls or exceed authorized external contact. Stop recurring structural blockers for a controlling decision, not another equivalent investigation.
 
 Keep one development trunk. Protect unpublished work, custody, evidence and rollback assets. Verify integration before claiming it. Record retention ownership and review points. Distinguish development, acceptance and deployment.
 
-Use the least expensive credible check. Reuse valid results and keep exact identifiers in durable records. Retain required independent integrity checks. For every complete, partial or stopped order, provide one self-contained review ZIP with a Markdown report and one verified absolute Windows forward-slash Markdown link. Report the outcome, significant exceptions and next owner briefly. State any delivery limitation.
+Use focused checks in iteration and one applicable full gate at authoritative integration unless a justified binding requirement demands more. Reuse valid evidence; refresh volatile and affected checks. Prefer isolated/nonproduction verification. Preserve mandatory release controls and independent integrity checks. Reconcile obsolete local procedures explicitly; no implicit waiver. Keep exact identifiers in durable records. For every complete, partial or stopped order, provide one self-contained review ZIP with a Markdown report and one verified absolute Windows forward-slash Markdown link. Report the outcome, significant exceptions and next owner briefly. State any delivery limitation.
