@@ -1,22 +1,20 @@
-# PAB-3.4 end-of-day protocol
+# PAB-3.5 | End of day and restart
 
-Architects and Builders consult this guide in the canonical PAB repository at the last useful handoff of an active workday. The lead links the reviewed revision once in the existing brief. Keep project records private. The [charter](PAB-3.md) governs authority, evidence and recovery.
+At the last useful handoff of an active day, the lead links this guide once at the adopted canonical revision in the existing brief. Follow [PAB-3.md](PAB-3.md) and current project decisions. Keep project facts private. Reuse existing evidence and report changes and exceptions. A quiet day calls for no separate report, meeting or test. Safety deadlines continue.
 
-**The goal is a safe restart with a plan the team has reviewed.** Use existing handoff records. Report changes and exceptions briefly. A quiet day needs no separate meeting, report or test run.
+## Builders
 
-## Builders · leave recoverable work
+1. State what advanced and the checks supporting it. The integrator publishes eligible work through approved review and verifies the remote revision. Distinguish merged, published candidate and local work. Keep acceptance, promotion and deployment separate.
+2. Check current worktree, index, untracked files and unpublished commits. Aim for a clean active checkout. Preserve unique work before cleanup. Never force cleanliness or publish restricted material. Compare content and lineage before inferring loss from counts. Distinguish inventory, backup and verified restore. State recovery scope and give gaps or divergence an owner and review point.
+3. Retire only verified disposable items you own, including tabs. Confirm the result. Leave shared or uncertain material intact. Record open operations, costs, recovery duties and next safe action.
+4. Link reusable evidence. Assign new failures and unresolved risks. Flag material rework, including unclear architectural direction, and suggest a practical improvement when useful.
 
-1. **Reconcile delivery.** Identify what advanced and which checks support it. The assigned integrator publishes qualified work through the approved private review process and verifies the remote revision. Distinguish merged work, a published candidate and local work. Keep acceptance, baseline and deployment status separate.
-2. **Protect unfinished work.** Check the assigned worktree, index, untracked files and unpublished commits. Aim for a clean active checkout. Preserve unique work in approved custody before cleanup. Distinguish an inventory, a content backup and a verified restore. Record any access gap or divergence with an owner and review point. Never force a clean status or publish restricted material.
-3. **Close what you own.** Retire verified disposable resources, files and tabs after preserving needed evidence. Check the result. Leave shared or uncertain material intact. Identify open operations, costs, recovery duties and the next safe action. Existing safety deadlines continue through handoff.
-4. **Report what matters.** Link reusable evidence. Give each new failure or unresolved risk an owner. Flag avoidable rework, including unclear architectural direction, and suggest one practical improvement when useful.
+## Architects
 
-## Architects · agree on the next day
+Reconcile each project’s results against current local handoffs. An earlier task report suffices only if it establishes the relevant current state. Mark missing receipts pending with owners. Retained exceptions with owners and review points can coexist with closure.
 
-Each Architect reconciles their project’s results and exceptions. For joint work, the delegated lead records one short plan after review with the participating Architects. Agree on the priority outcome, first action and owner, work that can proceed in parallel, and any decision or attendance the Principal must provide. Test the assumption most likely to invalidate the plan first.
-
-Record agreement or mark the unresolved point pending with its next owner. A posted proposal alone does not establish agreement. Detailed Builder orders can wait until restart.
+For joint work the delegated lead records one short plan with participating Architects. Name the priority, first action and owner, parallel work, and any indispensable Principal decision or attendance. Record actual concurrence or mark the open point pending with its next owner. A posted proposal alone cannot establish agreement. Detailed orders can wait.
 
 ## Restart
 
-Confirm the relevant revisions, changed conditions, interrupted cleanup and required receipts. Activate the assigned Builders and start independent work. Revisit recurring friction and retire steps that no longer improve a decision, recovery or restart.
+Verify revisions, changed conditions, receipts and interrupted cleanup. Activate assigned Builders and begin independent work. Test the assumption most likely to invalidate the plan first. Address repeated friction and retire obsolete steps within authority.
