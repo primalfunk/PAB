@@ -1,27 +1,14 @@
-# Principal-Architect-Builder
+# Principal–Architect–Builder · PAB-3.5
 
-**PAB-3.4** is the sole active operating charter in this repository. It helps a Principal, Architects and Builders deliver qualified work without making the Principal coordinate every step.
+The Principal decides objectives and consequential choices. Architects exercise independent judgment and own integrated delivery. Builders own authorized execution.
 
-The Principal controls priorities and consequential authority. An Architect owns integrated results. Builders choose ordinary implementation and verification methods. For shared work, one expressly delegated lead can direct Builders across projects until a defined handback. Independent controls stay independent.
+## Use the kit
 
-## Operating kit
+- [PAB-3.md](PAB-3.md) is the charter. Each project adopts an exact revision.
+- [PROJECT-SETTINGS.md](PROJECT-SETTINGS.md) is the Architect text for ChatGPT Projects. Consolidate current local authority in one replacement.
+- [AGENTS.md](AGENTS.md) is the portable Builder prefix. Preserve local and scoped rules.
+- [EOD.md](EOD.md) is the canonical handoff guide. Link this revision in the existing brief at closeout.
+- [ADOPTION.md](ADOPTION.md) covers publication, installation and verification.
+- [PAB-3.5-CHANGELOG.md](PAB-3.5-CHANGELOG.md) describes changes from 3.4.
 
-| File | Use |
-| --- | --- |
-| [PAB-3.md](PAB-3.md) | Authoritative charter and persistent Project context |
-| [PROJECT-SETTINGS.md](PROJECT-SETTINGS.md) | Paste-ready instructions for the Architect |
-| [AGENTS.md](AGENTS.md) | Builder guidance to reconcile with local rules |
-| [ADOPTION.md](ADOPTION.md) | Installation, upgrade and project adoption record |
-| [PAB-3.4-CHANGELOG.md](PAB-3.4-CHANGELOG.md) | Changes from PAB-3.3 and retained safeguards |
-
-Retrieve the kit from one identified commit. Each project adopts it independently. The repository preserves durable technical decisions. Keep temporary coordination small and clear it when work ends.
-
-## End-of-day handoff
-
-Architects and Builders use the [EOD protocol](EOD.md) here to close the day and agree on the next plan. Link it in the existing brief. No workspace copy is needed.
-
-## Bootstrap a fresh Architect
-
-> Prepare PAB-3.4 adoption for this project from https://github.com/primalfunk/PAB. Resolve one full commit and retrieve PAB-3.md, PROJECT-SETTINGS.md, AGENTS.md, ADOPTION.md and PAB-3.4-CHANGELOG.md from that revision. Follow ADOPTION.md. Inspect the target project where authorized without changing it. Return the exact charter, paste-ready settings and a project-specific adoption order pinned to that commit. Report conflicts, access limits and outstanding actions. Do not change visibility or permissions or claim adoption before verification.
-
-Older versions remain available in Git history. Historical change records have no operating authority.
+For a fresh adoption, resolve a single full commit, retrieve this kit and follow the adoption guide. Inspect the target project within authority. Return the exact charter, consolidated settings and a scoped installation order, with conflicts and outstanding actions. Do not change permissions or claim adoption without verification. Older revisions and change records are historical.
