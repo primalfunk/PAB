@@ -5,10 +5,10 @@
 ## Start a new project
 
 1. With the Principal’s authorization, pin a full commit of this repository.
-2. Use the [Architect settings](PACER-3.6.md#architect-settings) and add the [working rider](PACER-3.6-Rider.md) to the project’s `AGENTS.md`. Preserve applicable local rules.
+2. Copy the [PACER-3.6 Project Settings](PACER-3.6-PROJECT-SETTINGS.md) into the Architect’s ChatGPT Project instructions. Add the [working rider](PACER-3.6-Rider.md) to the project’s `AGENTS.md`. Preserve applicable local rules.
 3. Follow the [adoption checks](PACER-3.6.md#adoption) before claiming setup is complete. Product work starts with an authorized order.
 
-The [charter](PACER-3.6.md) includes both instruction blocks and an example order and return. The standalone rider is a copy for reuse.
+The [charter](PACER-3.6.md) includes both instruction blocks and an example order and return.
 
 ## Existing projects on PAB-3.5
 
