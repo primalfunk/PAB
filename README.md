@@ -1,12 +1,18 @@
-# PAB and PACER
+# PACER and PAB
 
-[**PACER-3.6**](PACER-3.6.md) is Jared Menard’s experimental continuation of PAB-3.5. A Coordinator integrates the work of Engineers and independent Reviewers. The single document includes adoption steps, Architect settings, working instructions and a status template.
+[**PACER-3.6**](PACER-3.6.md) is the preferred model for new projects. The Principal sets the objective, the Architect defines success, and one Coordinator owns the integrated result. The Coordinator can work alone or bring in Engineers and independent Reviewers as needed.
 
-Projects already using PAB-3.5 keep their existing charter. The root instruction files below belong to that kit.
+## Start a new project
 
-## Principal–Architect–Builder · PAB-3.5
+1. With the Principal’s authorization, pin a full commit of this repository.
+2. Use the [Architect settings](PACER-3.6.md#architect-settings) and add the [working rider](PACER-3.6-Rider.md) to the project’s `AGENTS.md`. Preserve applicable local rules.
+3. Follow the [adoption checks](PACER-3.6.md#adoption) before claiming setup is complete. Product work starts with an authorized order.
 
-The Principal decides objectives and consequential choices. Architects exercise independent judgment and own integrated delivery. Builders own authorized execution.
+The [charter](PACER-3.6.md) includes both instruction blocks and an example order and return. The standalone rider is a copy for reuse.
+
+## Existing projects on PAB-3.5
+
+Projects retain their adopted revision until the Principal explicitly authorizes migration. The root `PROJECT-SETTINGS.md` and `AGENTS.md` belong to PAB-3.5.
 
 ### Use the PAB-3.5 kit
 
@@ -17,4 +23,4 @@ The Principal decides objectives and consequential choices. Architects exercise 
 - [ADOPTION.md](ADOPTION.md) covers publication, installation and verification.
 - [PAB-3.5-CHANGELOG.md](PAB-3.5-CHANGELOG.md) describes changes from 3.4.
 
-For a fresh adoption, resolve a single full commit, retrieve this kit and follow the adoption guide. Inspect the target project within authority. Return the exact charter, consolidated settings and a scoped installation order, with conflicts and outstanding actions. Do not change permissions or claim adoption without verification. Older revisions and change records are historical.
+Use the project’s pinned revision for maintenance and restart. Earlier change records are historical.
