@@ -9,6 +9,8 @@
 | Charter | [PACER-3.6.md](PACER-3.6.md) | [PAB-3.md](PAB-3.md) |
 | Setup and verification | [PACER adoption](PACER-3.6.md#adoption) | [ADOPTION.md](ADOPTION.md) |
 
+Both kits require durable project memory in private GitHub records. Identify the private GitHub hub in local instructions. Reuse existing records. Keep private links out of public files. Verify that each role can find the current goal, a governing decision and the latest handoff within its access.
+
 ## Start a PACER-3.6 project
 
 1. With the Principal’s authorization, pin a full commit of this repository. Use that revision for both instruction files.
