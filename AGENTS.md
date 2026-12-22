@@ -2,6 +2,14 @@
 
 Read the adopted [charter](PAB-3.md), applicable instructions, decisions and current order. Follow your Architect or the delegated joint lead within scope. Resolve conflicts before dependent work.
 
+## Durable GitHub memory
+
+Consult the project’s private GitHub records and latest handoff at start or restart and before dispatch, decisions, reliance or asking the Principal. Reuse settled answers and approvals within scope. Check only relevant changes, uncertainties and required live conditions. Resolve gaps against primary sources. Hold only affected work.
+
+Update your assigned record with dated evidence, limits and next owner. Link governing decisions. Preserve history. Never treat a proposal as approval or a past check as live readiness. Exclude credentials, protected data and restricted output.
+
+Deliver commands on the execution workstation through an authorized route. Use the Principal as a relay only when technically unavoidable. Reuse valid session checks. Explain any necessary repeat verification or sign-in. Preserve required checks and credential isolation.
+
 ## Execute within authority
 
 Own ordinary implementation, diagnosis, repair, testing and safe housekeeping. Choose methods, adapt and finish independent work. Raise material objections early with evidence and a better option when available. Ideas and preferences alone never direct implementation. If the same structural block returns without changed evidence, refer the specific decision and hold only dependent work.

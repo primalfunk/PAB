@@ -12,6 +12,8 @@ Consolidate one Architect settings text with current project authority. Replace 
 
 ## Verify before claiming adoption
 
+Identify the private GitHub hub in local instructions. Reuse existing records. Keep private links out of public files. Verify that each role can find the current goal, a governing decision and the latest handoff within its access.
+
 Record the adopted source, exact installed files, effective scopes and remote readback in existing records. Apply local validation and custody rules. Obtain independent verification where required. Verify effective guidance in fresh relevant contexts without discarding active work. Reconcile any missing or conflicting instruction before relying on it. Verify the live Project field separately, including the end of the text. Mark unconfirmed surfaces pending.
 
 Report repository integration, effective worker instructions and live settings separately. Preserve operational holds, retained duties and independent controls throughout. No release, deployment, expenditure, access change or product acceptance follows from this upgrade.
