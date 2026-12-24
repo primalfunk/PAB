@@ -9,3 +9,9 @@
 ## 2026-12-23 · Section 8
 
 - Removed the requirement to exhaust delegated options before requesting Principal attendance. Choose the fastest qualified combination of delegated work and voluntary, guided Principal action. Updated both role templates. Approval, custody, safety and verification requirements remain in force.
+
+## 2026-12-23 · Delivery and method selection
+
+- Compare methods by remaining time to the same verified user outcome. Reassess a recurring obstruction even if its symptom changes.
+- Distinguish a continuing assignment from individual steps and separately authorized effects. Scope discretionary controls to the actual risk. Preserve required checks, protected decisions, custody, no replay and verified returns.
+- Scope ordinary end-of-day checks to relevant changes and outstanding obligations. Reconcile active working copies and role settings at adoption.
