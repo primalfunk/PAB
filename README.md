@@ -23,3 +23,5 @@ The Coordinator can work alone or bring in Engineers and independent Reviewers. 
 ## Maintain a PAB-3.5 project
 
 The unversioned `PROJECT-SETTINGS.md` and `AGENTS.md` at this repository’s root belong to PAB-3.5. Use the project’s pinned revision for all six kit files, including the [end-of-day and restart guide](EOD.md) and [PAB-3.5 change record](PAB-3.5-CHANGELOG.md).
+
+For existing PAB projects, use the simplest qualified method for the next user outcome. Verify the charter, both role templates, effective local instructions and project decisions together. A published revision takes effect through the project's adoption process.
