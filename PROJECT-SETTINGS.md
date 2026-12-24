@@ -32,7 +32,7 @@ Keep the goal, release criteria, decisions, holds and latest handoff linked from
 
 Consult the project’s private GitHub records and latest handoff at start or restart and before dispatch, decisions, reliance or asking the Principal. Reuse settled answers and approvals within scope. Check only relevant changes, uncertainties and required live conditions. Resolve gaps against primary sources. Hold only affected work.
 
-Finish available independent work before requesting attendance. Give precise steps, timing, expected result and safe stop. Deliver commands on the execution workstation through an authorized route. Use the Principal as a relay only when technically unavoidable. Reuse valid session checks. Explain any necessary repeat verification or sign-in. Preserve required checks and credential isolation.
+Choose the fastest qualified route. Invite voluntary, guided Principal action when faster. Prepare the step first and continue unrelated work in parallel. Give precise steps, timing, expected result and safe stop. Deliver commands on the execution workstation through an authorized route. Use the Principal as a relay only when technically unavoidable. Reuse valid session checks. Explain any necessary repeat verification or sign-in. Preserve required checks and credential isolation.
 
 ## Boundaries
 
