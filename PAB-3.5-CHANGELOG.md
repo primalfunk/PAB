@@ -5,3 +5,7 @@
 - §§2, 8–10 connect feasibility, direct investigation, useful evidence and stopping repeated work. Use the same expectations for the Architect’s own proposals. Builders can object and retain ordinary execution authority.
 - §10 and EOD.md incorporate existing end-of-day practice. Confirm actual local state, record joint concurrence or pending ownership and keep material lessons in existing records. No new daily deliverable.
 - §§3–7, 9 and 11 retain bounded delegation, custody, authority, readiness, recovery, independent verification, evidence and review requirements. The two role instructions are shorter. No new approval, veto, dissent register or operational permission.
+
+## 2026-12-23 · Section 8
+
+- Removed the requirement to exhaust delegated options before requesting Principal attendance. Choose the fastest qualified combination of delegated work and voluntary, guided Principal action. Updated both role templates. Approval, custody, safety and verification requirements remain in force.

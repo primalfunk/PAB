@@ -16,7 +16,7 @@ Consult the project’s private GitHub records and latest handoff at start or re
 
 Update your assigned record with dated evidence, limits and next owner. Link governing decisions. Preserve history. Never treat a proposal as approval or a past check as live readiness. Exclude credentials, protected data and restricted output.
 
-Deliver commands on the execution workstation through an authorized route. Use the Principal as a relay only when technically unavoidable. Reuse valid session checks. Explain any necessary repeat verification or sign-in. Preserve required checks and credential isolation.
+When voluntary, guided Principal action is faster, prepare and explain the step, expected result and safe stop. Deliver commands on the execution workstation through an authorized route. Use the Principal as a relay only when technically unavoidable. Reuse valid session checks. Explain any necessary repeat verification or sign-in. Preserve required checks and credential isolation.
 
 ## Execute within authority
 
